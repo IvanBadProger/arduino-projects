@@ -1,0 +1,55 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Subcircuit" CircId="Uno-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-180,-68" rotation="0" hflip="1" vflip="1" label="Uno-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega328-109" Frequency="16 MHz" Program="../../../OneDrive/Рабочий стол/sketch_may04a/sketch_may04a.ino.standard.hex" Auto_Load="false" saveEepr="true" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="Led" CircId="Led-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,-184" rotation="0" hflip="1" vflip="1" label="Led-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-6" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-144,-184" rotation="0" hflip="1" vflip="1" label="Resistor-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Ground" CircId="Ground-7" mainComp="false" Show_id="false" Show_Val="false" Pos="96,-92" rotation="0" hflip="1" vflip="1" label="Ground-7" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-9" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="132,-48" rotation="450" hflip="1" vflip="1" label="Potentiometer-9" idLabPos="-16,-40" labelrot="0" valLabPos="15,-20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="38 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Led" CircId="Led-15" mainComp="false" Show_id="false" Show_Val="false" Pos="-20,-140" rotation="-360" hflip="1" vflip="1" label="Led-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-16" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-144,-140" rotation="0" hflip="1" vflip="1" label="Resistor-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Push" CircId="Push-19" mainComp="false" Show_id="false" Show_Val="false" Pos="180,-152" rotation="270" hflip="1" vflip="1" label="Push-19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Node" CircId="Node-13" mainComp="false" Pos="96,-108" />
+
+<item itemtype="Node" CircId="Node-17" mainComp="false" Pos="96,-112" />
+
+<item itemtype="Node" CircId="Node-21" mainComp="false" Pos="96,-116" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="Led-3-lPin" endpinid="Resistor-6-rPin" pointList="-24,-184,-128,-184" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="Potentiometer-9-PinA" endpinid="Node-13-1" pointList="132,-64,132,-108,96,-108" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="Node-13-2" endpinid="Ground-7-Gnd" pointList="96,-108,96,-108" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Potentiometer-9-PinB" endpinid="Uno-1-5V0" pointList="132,-32,132,28,-28,28" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="Potentiometer-9-PinM" endpinid="Uno-1-A0" pointList="116,-48,116,-12,-28,-12" />
+
+<item itemtype="Connector" uid="Connector-32" startpinid="Led-15-lPin" endpinid="Resistor-16-rPin" pointList="-36,-140,-128,-140" />
+
+<item itemtype="Connector" uid="Connector-36" startpinid="Led-3-rPin" endpinid="Node-17-0" pointList="8,-184,96,-184,96,-112" />
+
+<item itemtype="Connector" uid="Connector-37" startpinid="Node-17-2" endpinid="Node-13-0" pointList="96,-112,96,-108" />
+
+<item itemtype="Connector" uid="Connector-43" startpinid="Resistor-6-lPin" endpinid="Uno-1-10" pointList="-160,-184,-308,-184,-308,36,-172,36" />
+
+<item itemtype="Connector" uid="Connector-44" startpinid="Resistor-16-lPin" endpinid="Uno-1-9" pointList="-160,-140,-284,-140,-284,28,-172,28" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="Push-19-switch0pinN" endpinid="Node-21-1" pointList="180,-168,96,-168,96,-116" />
+
+<item itemtype="Connector" uid="Connector-50" startpinid="Led-15-rPin" endpinid="Node-21-0" pointList="-4,-140,96,-140,96,-116" />
+
+<item itemtype="Connector" uid="Connector-51" startpinid="Node-21-2" endpinid="Node-17-1" pointList="96,-116,96,-112" />
+
+<item itemtype="Connector" uid="Connector-52" startpinid="Push-19-pinP0" endpinid="Uno-1-2" pointList="180,-136,180,-84,-216,-84,-216,-36,-172,-36" />
+
+</circuit>
